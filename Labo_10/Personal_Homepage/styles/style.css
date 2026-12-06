@@ -1,0 +1,14 @@
+body {
+    font-family: "Inter", sans-serif;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+
+.card-img-top {
+    height: 160px;
+    object-fit: cover;
+}
